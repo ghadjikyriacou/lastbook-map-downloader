@@ -86,4 +86,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHA
 
 ## Support the project
 
-If it is useful to you, there is a **♥ Donate** button in the window. The publisher sets its address in `donate_url.txt` (see `donate_url.txt.example`).
+If it is useful to you, there is a **♥ Donate** button in the window.
+Or click on [![Donate via Revolut](https://shields.io)](https://revolut.me/ghadjikyriacou)
