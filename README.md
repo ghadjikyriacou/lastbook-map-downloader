@@ -27,6 +27,12 @@ Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut
 
 ## Install
 
+Clone this repository:
+```
+git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
+cd lastbook-map-downloader
+```
+
 You need **Python 3.9 or later with tkinter** (the window). The installers check for it, install what is missing, and create a launcher:
 
 | System | Run |
@@ -39,12 +45,6 @@ Then start **LastBook Map Downloader** from the launcher, or:
 
 ```
 python3 lastbook_map_downloader.py          # on Windows: py lastbook_map_downloader.py
-```
-
-Clone this repository:
-```
-git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
-cd lastbook-map-downloader
 ```
 
 ## Use
