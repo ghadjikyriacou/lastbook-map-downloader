@@ -42,7 +42,10 @@ python3 lastbook_map_downloader.py          # on Windows: py lastbook_map_downlo
 ```
 
 Clone this repository:
+```
 git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
+cd lastbook-map-downloader
+```
 
 ## Use
 
