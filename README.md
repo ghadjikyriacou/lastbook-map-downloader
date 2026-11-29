@@ -29,8 +29,11 @@ Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut
 
 Clone this repository:
 ```
+Download ZIP: https://github.com/ghadjikyriacou/lastbook-map-downloader/archive/refs/heads/main.zip
+
+or
+
 git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
-cd lastbook-map-downloader
 ```
 
 You need **Python 3.9 or later with tkinter** (the window). The installers check for it, install what is missing, and create a launcher:
