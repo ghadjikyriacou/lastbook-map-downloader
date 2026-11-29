@@ -28,11 +28,11 @@ Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut
 ## Install
 
 Clone this repository:
-```
+
 Download ZIP: https://github.com/ghadjikyriacou/lastbook-map-downloader/archive/refs/heads/main.zip
 
 or
-
+```
 git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
 ```
 
