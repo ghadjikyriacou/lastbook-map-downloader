@@ -20,6 +20,11 @@
 - **Creates a Lastbook library** if there is none, so you do not have to choose a US map in Lastbook's own setup.
 - **Runs on Windows, macOS and Linux** with only Python's standard library. No packages to install.
 
+## Support the project
+
+If it is useful to you, there is a **♥ Donate** button in the window.
+Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut&logoColor=fff)](https://revolut.me/ghadjikyriacou)
+
 ## Install
 
 You need **Python 3.9 or later with tkinter** (the window). The installers check for it, install what is missing, and create a launcher:
@@ -83,8 +88,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHA
 - The program is released under the **[MIT License](LICENSE)**, © 2026 GH IT Services.
 - Map data © **[OpenStreetMap contributors](https://www.openstreetmap.org/copyright)**, [Open Database Licence (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Extracts by [Geofabrik](https://download.geofabrik.de). If you share maps built with this program, keep the attribution and read [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) first.
 - The program contacts only `download.geofabrik.de`, sends no information about you, and has no telemetry.
-
-## Support the project
-
-If it is useful to you, there is a **♥ Donate** button in the window.
-Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut&logoColor=fff)](https://revolut.me/ghadjikyriacou)
