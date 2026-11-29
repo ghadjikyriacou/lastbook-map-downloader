@@ -41,7 +41,8 @@ Then start **LastBook Map Downloader** from the launcher, or:
 python3 lastbook_map_downloader.py          # on Windows: py lastbook_map_downloader.py
 ```
 
-Download a ready-made package from the [Releases](../../releases) page, or clone this repository.
+Clone this repository:
+git clone https://github.com/ghadjikyriacou/lastbook-map-downloader.git
 
 ## Use
 
