@@ -87,4 +87,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHA
 ## Support the project
 
 If it is useful to you, there is a **♥ Donate** button in the window.
-Or click on [![Donate via Revolut](https://shields.io)](https://revolut.me/ghadjikyriacou)
+Or click on [![Revolut](https://img.shields.io/badge/Revolut-191C1F?logo=revolut&logoColor=fff)](https://revolut.me/ghadjikyriacou)
